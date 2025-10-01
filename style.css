@@ -1,0 +1,175 @@
+/* Import font & icon */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+/* Elemen dasar */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ff6ec4, #7873f5, #4ade80);
+  background-size: 300% 300%;
+  animation: gradientShift 12s ease infinite;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  min-height: 100vh;
+}
+
+/* Animasi background neon */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Judul */
+#judul {
+  text-align: center;
+  color: #2c3e50;
+  margin: 30px 0;
+  font-size: 2.8em;
+  letter-spacing: 2px;
+  font-weight: 700;
+  animation: slideDown 1s ease-in-out;
+}
+
+/* Tata letak profil & kontak */
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Foto profil */
+.foto-profil {
+  display: block;
+  margin: 0 auto 20px;
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #a5f3fc;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.foto-profil:hover {
+  transform: scale(1.07) rotate(3deg);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* Card umum */
+.card {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* Profil */
+.profil h2 {
+  color: #6a5acd;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.profil ul {
+  list-style: none;
+  padding: 0;
+}
+
+.profil li {
+  margin: 8px 0;
+  font-size: 1.1em;
+  padding: 6px;
+  border-radius: 8px;
+  background: #fce7f3;
+  transition: background 0.3s ease;
+}
+
+.profil li:hover {
+  background: #e0f2fe;
+}
+
+/* Kontak */
+.kontak {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.95);
+  max-width: 320px;
+  margin: 20px auto;
+  height: 250px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Judul */
+.kontak h2 {
+  color: #ff6ec4;
+  margin-bottom: 12px;
+  font-size: 1.4em;
+}
+
+/* Link kontak */
+.kontak a {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin: 10px auto;
+  font-size: 1.1em;
+  color: #2c3e50;
+  background: #e0f7fa;
+  padding: 12px 18px;     /* ukuran tetap seperti di screenshot */
+  border-radius: 50px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  width: fit-content;
+}
+
+.kontak a:hover {
+  background: #ff6ec4;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Ikon lingkaran */
+.kontak a i {
+  margin-right: 10px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 0.9em;
+}
+
+/* Warna khusus ikon */
+.kontak a .fa-envelope { background: #3498db; }   /* Email = biru */
+.kontak a .fa-instagram { background: #e84393; } /* IG = pink */
+.kontak a .fa-linkedin { background: #0077b5; }  /* LinkedIn = biru tua */
+
+
+/* Animasi judul */
+@keyframes slideDown {
+  from { transform: translateY(-40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+  .foto-profil {
+    width: 150px;
+    height: 150px;
+  }
+}
